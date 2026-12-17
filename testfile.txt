@@ -1,1 +1,1 @@
-New text for new branch
+Пример pull request
